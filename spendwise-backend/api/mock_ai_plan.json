@@ -1,0 +1,28 @@
+{
+  "status": "success",
+  "health_score": 59,
+  "headline": "High travel and housing overhead are outpacing income inflow across your dataset.",
+  "summary": "Across 1,500 parsed transactions, total expenses (1,227,194.37) exceed recorded inflows (734,087.00). Travel and Rent represent your largest cash outflows, accounting for over 27% of total spending.",
+  "key_patterns": [
+    "Travel is your highest outflow category at 169,497.79 across 160 transactions.",
+    "Food & Drink and Entertainment combined total over 307,000 in discretionary spending."
+  ],
+  "action_plan": [
+    {
+      "category": "Travel",
+      "current_spend": "169,497.79",
+      "recommended_cap": "130,000.00",
+      "tip": "Optimize transit routes and consolidate trips to reduce frequent high-cost bookings.",
+      "potential_savings": "39,497.79 / cycle"
+    },
+    {
+      "category": "Food & Drink",
+      "current_spend": "159,493.39",
+      "recommended_cap": "120,000.00",
+      "tip": "Establish a weekly dining ceiling to curb frequent mid-tier discretionary charges.",
+      "potential_savings": "39,493.39 / cycle"
+    }
+  ],
+  "total_projected_savings": "78,991.18 / cycle",
+  "closing_nudge": "Capping variable travel and dining expenses will immediately stabilize your monthly cash flow."
+}

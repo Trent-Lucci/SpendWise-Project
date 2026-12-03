@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --sw-bg: #f8fafc;
+  --sw-surface: #ffffff;
+  --sw-surface-subtle: #f1f5f9;
+  --sw-text: #0f172a;
+  --sw-text-muted: #475569;
+  --sw-border: #cbd5e1;
+  --sw-brand: #0d9488;
+  --sw-brand-hover: #0f766e;
+  --sw-ring: rgba(13, 148, 136, 0.35);
+}
+
+.dark {
+  color-scheme: dark;
+  --sw-bg: #020617;
+  --sw-surface: #0f172a;
+  --sw-surface-subtle: #1e293b;
+  --sw-text: #f8fafc;
+  --sw-text-muted: #cbd5e1;
+  --sw-border: #334155;
+  --sw-brand: #14b8a6;
+  --sw-brand-hover: #2dd4bf;
+  --sw-ring: rgba(45, 212, 191, 0.4);
+}
+
+html {
+  font-size: 17px;
+  background-color: var(--sw-bg);
+  color: var(--sw-text);
+  overflow-x: hidden;
+}
+
+body {
+  font-family: inherit;
+  background-color: var(--sw-bg);
+  color: var(--sw-text);
+  overflow-x: hidden;
+  font-variant-numeric: tabular-nums;
+}
+
+input, select, button, textarea {
+  font-size: 0.875rem !important;
+}
